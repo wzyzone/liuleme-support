@@ -1,3 +1,6 @@
+// 上架后只需把最终商店地址粘贴到这里，主页的两个下载按钮会同时启用。
+const APP_STORE_URL = '';
+
 function storedLanguage() {
   try {
     return localStorage.getItem('liuleme-language');
@@ -39,6 +42,23 @@ function applyLanguage(language, { persist = false } = {}) {
       element.dataset[`aria${language === 'zh' ? 'Zh' : 'En'}`],
     );
   });
+  document.querySelectorAll('[data-src-zh][data-src-en]').forEach((element) => {
+    const source = element.dataset[language === 'zh' ? 'srcZh' : 'srcEn'];
+    if (source && element.getAttribute('src') !== source) element.src = source;
+  });
+  document.querySelectorAll('[data-app-store-link]').forEach((link) => {
+    if (APP_STORE_URL) {
+      link.href = APP_STORE_URL;
+      link.removeAttribute('aria-disabled');
+      link.removeAttribute('tabindex');
+      link.textContent = link.dataset[language];
+    } else {
+      link.href = '#';
+      link.setAttribute('aria-disabled', 'true');
+      link.setAttribute('tabindex', '-1');
+      link.textContent = link.dataset[language === 'zh' ? 'pendingZh' : 'pendingEn'];
+    }
+  });
 
   document.documentElement.lang = language === 'en' ? 'en' : 'zh-CN';
   const title = document.body.dataset[`title${language === 'zh' ? 'Zh' : 'En'}`];
@@ -59,4 +79,24 @@ document.querySelectorAll('[data-language]').forEach((button) => {
   });
 });
 
+document.addEventListener('click', (event) => {
+  if (event.target.closest('[data-app-store-link][aria-disabled="true"]')) {
+    event.preventDefault();
+  }
+});
+
 applyLanguage(preferredLanguage());
+
+const revealItems = document.querySelectorAll('.reveal');
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+  revealItems.forEach((item) => item.classList.add('is-visible'));
+} else {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+  revealItems.forEach((item) => revealObserver.observe(item));
+}

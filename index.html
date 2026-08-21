@@ -4,55 +4,111 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#FFB000">
-  <title>遛了么｜好好走一段路</title>
+  <meta name="description" content="遛了么是一款把遛狗路线、气味领地、成长等级与成就收藏留在本机的 iPhone App。">
+  <title>遛了么｜每一步都在扩张它的世界</title>
   <link rel="icon" type="image/png" href="app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-title-zh="遛了么｜好好走一段路" data-title-en="Been Walkies? | Every walk matters">
+<body class="home-page" data-title-zh="遛了么｜每一步都在扩张它的世界" data-title-en="Been Walkies? | Every step expands their world">
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="遛了么首页" data-aria-zh="遛了么首页" data-aria-en="Been Walkies? home">
       <img src="app-icon.png" alt="遛了么 App 图标" data-alt-zh="遛了么 App 图标" data-alt-en="Been Walkies? app icon">
       <span data-zh="遛了么" data-en="Been Walkies?">遛了么</span>
     </a>
     <nav aria-label="网站导航" data-aria-zh="网站导航" data-aria-en="Site navigation">
-      <a href="privacy.html" data-zh="隐私政策" data-en="Privacy">隐私政策</a>
+      <a href="#world" data-zh="领地玩法" data-en="Territory">领地玩法</a>
+      <a href="#progress" data-zh="成长收藏" data-en="Progress">成长收藏</a>
+      <a href="privacy.html" data-zh="隐私" data-en="Privacy">隐私</a>
       <a href="support.html" data-zh="支持" data-en="Support">支持</a>
+      <div class="language-switch" aria-label="语言" data-aria-zh="语言" data-aria-en="Language">
+        <button class="lang" type="button" data-language="zh" aria-pressed="true">中</button>
+        <button class="lang" type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
+    <a class="header-store-link" href="#" data-app-store-link data-zh="App Store 下载" data-en="Download" data-pending-zh="App Store 即将上线" data-pending-en="App Store coming soon">App Store 即将上线</a>
   </header>
 
   <main>
-    <section class="hero shell">
-      <div class="hero-copy">
-        <p class="eyebrow" data-zh="遛了么 · DOG WALK JOURNAL" data-en="BEEN WALKIES? · DOG WALK JOURNAL">遛了么 · DOG WALK JOURNAL</p>
-        <h1 class="language-content" data-content="zh">和狗狗，<br><em>好好走一段路。</em></h1>
-        <h1 class="language-content hidden" data-content="en">Every walk,<br><em>worth remembering.</em></h1>
-        <p class="hero-lead" data-zh="记录路线，也记录那些停下来闻闻、撒尿、便便和一起回家的时刻。" data-en="Save the route, the sniff stops, the care moments, and the walk home together.">记录路线，也记录那些停下来闻闻、撒尿、便便和一起回家的时刻。</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="support.html" data-zh="需要帮助" data-en="Get support">需要帮助</a>
-          <a class="button button-quiet" href="privacy.html" data-zh="了解隐私" data-en="Privacy details">了解隐私</a>
+    <section class="campaign-hero shell" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="sr-only" data-zh="遛出去的每一步，都在扩张它的世界" data-en="Every step expands their little world">遛出去的每一步，都在扩张它的世界</h1>
+      <img class="campaign-key-art" data-src-zh="assets/hero-zh.jpg?v=2" data-src-en="assets/hero-en.jpg?v=2" src="assets/hero-zh.jpg?v=2" alt="遛了么的气味领地、成长等级和散步结算界面" data-alt-zh="遛了么的气味领地、成长等级和散步结算界面" data-alt-en="Been Walkies? territory, growth level, and walk result screens">
+      <div class="hero-download">
+        <span data-zh="仅 iPhone · ¥3 买断 · 无广告" data-en="iPhone only · One-time purchase · No ads">仅 iPhone · ¥3 买断 · 无广告</span>
+      </div>
+    </section>
+
+    <section class="manifesto shell" id="world">
+      <aside class="section-marker">§ 01 — <span data-zh="领地" data-en="Territory">领地</span></aside>
+      <div class="manifesto-copy">
+        <p class="eyebrow" data-zh="不是把路线画完就结束" data-en="THE WALK DOESN'T END AT THE ROUTE">不是把路线画完就结束</p>
+        <h2 class="language-content" data-content="zh">它停下来的地方，<br>会慢慢变成<em>自己的江山。</em></h2>
+        <h2 class="language-content hidden" data-content="en">The places they stop<br>slowly become <em>their world.</em></h2>
+        <p data-zh="每一次便便和尿尿都会在地图上留下气味。附近的标记彼此叠加，形成会变化、会变淡、也能继续扩张的气味领地。" data-en="Every pee and poop leaves scent on the map. Nearby marks build a territory that can grow, fade, and come alive again on the next walk.">每一次便便和尿尿都会在地图上留下气味。附近的标记彼此叠加，形成会变化、会变淡、也能继续扩张的气味领地。</p>
+        <dl class="product-facts">
+          <div><dt data-zh="领地" data-en="Territory">领地</dt><dd data-zh="真实便尿记录形成" data-en="Built from real care logs">真实便尿记录形成</dd></div>
+          <div><dt data-zh="活跃度" data-en="Activity">活跃度</dt><dd data-zh="久未巡视会逐渐变淡" data-en="Fades when left unvisited">久未巡视会逐渐变淡</dd></div>
+          <div><dt data-zh="等级" data-en="Levels">等级</dt><dd data-zh="探索越多，版图越大" data-en="More exploring, a bigger world">探索越多，版图越大</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <figure class="product-proof shell reveal" aria-labelledby="proof-caption">
+      <img data-src-zh="assets/proof-zh.jpg?v=2" data-src-en="assets/proof-en.jpg?v=2" src="assets/proof-zh.jpg?v=2" loading="lazy" alt="遛了么领地、升级和成就收藏三个真实界面" data-alt-zh="遛了么领地、升级和成就收藏三个真实界面" data-alt-en="Real Been Walkies? territory, growth, and achievement screens">
+      <figcaption id="proof-caption" data-zh="一程散步，三种成长。真实界面与宣传演示数据。" data-en="One walk, three ways to grow. Real product UI with showcase data.">一程散步，三种成长。真实界面与宣传演示数据。</figcaption>
+    </figure>
+
+    <section class="progress-story shell" id="progress">
+      <div class="progress-intro">
+        <aside class="section-marker">§ 02 — <span data-zh="成长" data-en="Progress">成长</span></aside>
+        <div>
+          <p class="eyebrow" data-zh="每次出门都有回报" data-en="EVERY WALK PAYS BACK">每次出门都有回报</p>
+          <h2 class="language-content" data-content="zh">领地会变化，<br><em>陪伴不会清零。</em></h2>
+          <h2 class="language-content hidden" data-content="en">Territory evolves.<br><em>Companionship stays.</em></h2>
+          <p data-zh="成长值永久累积，领地等级随当前气味版图变化。散步次数、距离、时长和便尿照护，都有清楚的来源。" data-en="Permanent growth records companionship over time, while territory levels respond to the scent map today. Walks, distance, time, and care all count.">成长值永久累积，领地等级随当前气味版图变化。散步次数、距离、时长和便尿照护，都有清楚的来源。</p>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="icon-frame"><img src="app-icon.png" alt=""></div>
-        <span class="spark spark-a"></span><span class="spark spark-b"></span><span class="spark spark-c"></span>
+
+      <div class="poster-run" aria-label="核心玩法宣传图" data-aria-zh="核心玩法宣传图" data-aria-en="Core product posters">
+        <figure><img data-src-zh="assets/play-zh.jpg?v=2" data-src-en="assets/play-en.jpg?v=2" src="assets/play-zh.jpg?v=2" loading="lazy" alt="气味领地宣传图" data-alt-zh="气味领地宣传图" data-alt-en="Scent territory poster"><figcaption><span>01</span><b data-zh="扩张领地" data-en="Claim territory">扩张领地</b></figcaption></figure>
+        <figure><img data-src-zh="assets/growth-zh.jpg?v=2" data-src-en="assets/growth-en.jpg?v=2" src="assets/growth-zh.jpg?v=2" loading="lazy" alt="成长等级宣传图" data-alt-zh="成长等级宣传图" data-alt-en="Growth level poster"><figcaption><span>02</span><b data-zh="积累成长" data-en="Build growth">积累成长</b></figcaption></figure>
+        <figure><img data-src-zh="assets/collect-zh.jpg?v=2" data-src-en="assets/collect-en.jpg?v=2" src="assets/collect-zh.jpg?v=2" loading="lazy" alt="成就收藏宣传图" data-alt-zh="成就收藏宣传图" data-alt-en="Achievement collection poster"><figcaption><span>03</span><b data-zh="发现秘密" data-en="Uncover secrets">发现秘密</b></figcaption></figure>
       </div>
     </section>
 
-    <section class="feature-grid shell" aria-label="产品特点" data-aria-zh="产品特点" data-aria-en="Product highlights">
-      <article class="feature-card"><span class="feature-icon">⌁</span><h2 data-zh="每一步都有记录" data-en="Every step, saved">每一步都有记录</h2><p data-zh="路线、距离、时长和照护标记，一次散步完整保存。" data-en="Keep the route, distance, time, and care markers from every walk.">路线、距离、时长和照护标记，一次散步完整保存。</p></article>
-      <article class="feature-card"><span class="feature-icon">✦</span><h2 data-zh="每只狗都有自己的故事" data-en="A story for every dog">每只狗都有自己的故事</h2><p data-zh="支持多只狗狗，成长、领地和回顾分别归属到每个伙伴。" data-en="Growth, territory, and memories stay connected to each companion.">支持多只狗狗，成长、领地和回顾分别归属到每个伙伴。</p></article>
-      <article class="feature-card"><span class="feature-icon">↗</span><h2 data-zh="只属于你的本地记录" data-en="Your walks stay yours">只属于你的本地记录</h2><p data-zh="不需要账号，不接广告和行为分析；数据管理权留在你手里。" data-en="No account, ads, or behavioral analytics. Your data stays under your control.">不需要账号，不接广告和行为分析；数据管理权留在你手里。</p></article>
+    <section class="walk-ledger shell reveal">
+      <aside class="section-marker">§ 03 — <span data-zh="完整记录" data-en="The full walk">完整记录</span></aside>
+      <div class="ledger-main">
+        <h2 data-zh="可玩，但不玩虚的。" data-en="Playful, but grounded in real walks.">可玩，但不玩虚的。</h2>
+        <p data-zh="领地、等级与成就都来自真实散步。路线、距离、时长、起终点、多狗同行与每个便尿记录，会在结束时一次结算清楚。" data-en="Territory, levels, and achievements all begin with a real walk. Route, distance, time, companions, and every care mark come together in one clear result.">领地、等级与成就都来自真实散步。路线、距离、时长、起终点、多狗同行与每个便尿记录，会在结束时一次结算清楚。</p>
+      </div>
+      <ol class="ledger-list">
+        <li><span>01</span><b data-zh="路线回放" data-en="Route replay">路线回放</b><small data-zh="看见走过哪里，也看见每一次停留" data-en="See the path and every care stop">看见走过哪里，也看见每一次停留</small></li>
+        <li><span>02</span><b data-zh="多狗分别记录" data-en="Made for multiple dogs">多狗分别记录</b><small data-zh="奶糖的记录，不会算到豆包头上" data-en="Each companion keeps the right logs">奶糖的记录，不会算到豆包头上</small></li>
+        <li><span>03</span><b data-zh="生成分享图" data-en="Shareable stories">生成分享图</b><small data-zh="路线、运动数据和萌宠照片任你选择" data-en="Routes, stats, or a favorite portrait">路线、运动数据和萌宠照片任你选择</small></li>
+      </ol>
     </section>
 
-    <section class="link-panel shell">
-      <div><p class="eyebrow">READY WHEN YOU ARE</p><h2 data-zh="需要查看完整说明？" data-en="Looking for the details?">需要查看完整说明？</h2></div>
-      <div class="panel-links"><a href="privacy.html"><span data-zh="隐私政策" data-en="Privacy Policy">隐私政策</span> <span>→</span></a><a href="support.html"><span data-zh="支持与联系" data-en="Support &amp; contact">支持与联系</span> <span>→</span></a></div>
+    <section class="privacy-promise shell reveal">
+      <p class="eyebrow">LOCAL FIRST</p>
+      <h2 class="language-content" data-content="zh">不登录。没广告。<br><em>散步记录留在你的 iPhone。</em></h2>
+      <h2 class="language-content hidden" data-content="en">No account. No ads.<br><em>Your walks stay on your iPhone.</em></h2>
+      <p data-zh="遛了么不要求注册账号，不接广告与行为分析。狗狗资料、头像、路线和照护记录默认只保存在当前设备。" data-en="Been Walkies? needs no account and includes no ads or behavioral analytics. Dog profiles, photos, routes, and care logs stay on your device by default.">遛了么不要求注册账号，不接广告与行为分析。狗狗资料、头像、路线和照护记录默认只保存在当前设备。</p>
+      <a href="privacy.html" data-zh="阅读完整隐私政策 →" data-en="Read the full privacy policy →">阅读完整隐私政策 →</a>
+    </section>
+
+    <section class="final-close shell">
+      <img src="app-icon.png" alt="" aria-hidden="true">
+      <p class="eyebrow" data-zh="准备好出发了吗？" data-en="READY FOR WALKIES?">准备好出发了吗？</p>
+      <h2 data-zh="今天的路，值得留下。" data-en="Today's walk is worth keeping.">今天的路，值得留下。</h2>
+      <a class="app-store-button app-store-button-dark" href="#" data-app-store-link data-zh="在 App Store 下载" data-en="Download on the App Store" data-pending-zh="App Store 即将上线" data-pending-en="Coming soon to the App Store">App Store 即将上线</a>
+      <small data-zh="正式链接预留完成，上架后只需替换一处地址。" data-en="The App Store link is ready to be activated after release.">正式链接预留完成，上架后只需替换一处地址。</small>
     </section>
   </main>
 
-  <footer class="site-footer shell"><span data-zh="© 2026 遛了么" data-en="© 2026 Been Walkies?">© 2026 遛了么</span><a href="mailto:wzyzone@outlook.com">wzyzone@outlook.com</a></footer>
+  <footer class="site-footer shell">
+    <span data-zh="© 2026 遛了么" data-en="© 2026 Been Walkies?">© 2026 遛了么</span>
+    <div><a href="privacy.html" data-zh="隐私" data-en="Privacy">隐私</a><a href="support.html" data-zh="支持" data-en="Support">支持</a><a href="mailto:wzyzone@outlook.com">wzyzone@outlook.com</a></div>
+  </footer>
   <script src="language.js"></script>
 </body>
 </html>
