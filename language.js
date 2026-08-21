@@ -19,7 +19,8 @@ function preferredLanguage() {
   const languages = navigator.languages?.length
     ? navigator.languages
     : [navigator.language || 'en'];
-  return languages.some((language) => language.startsWith('zh')) ? 'zh' : 'en';
+  const primaryLanguage = String(languages[0] || 'en').toLowerCase();
+  return primaryLanguage.startsWith('zh') ? 'zh' : 'en';
 }
 
 function applyLanguage(language, { persist = false } = {}) {
